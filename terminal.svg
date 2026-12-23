@@ -29,8 +29,32 @@
     <tspan class="prompt-user">rainneb@Rainnes-MacBook-Air</tspan>:<tspan class="prompt-path">~</tspan>$ <tspan class="cmd">neofetch</tspan>
   </text>
 
-  <rect x="24" y="84" width="114" height="114" rx="4" fill="#020502" stroke="#0f3d0f" stroke-width="1.5" />
-  <image x="30" y="80" width="110" height="122" href="data:image/svg+xml;base64,..." />
+  <!-- Classic Seated Tux (Original Colors) -->
+  <g transform="translate(26, 82)">
+    <defs>
+      <radialGradient id="bellyGrad" cx="50%" cy="45%" r="55%">
+        <stop offset="70%" stop-color="#ffffff" />
+        <stop offset="100%" stop-color="#cfd8dc" />
+      </radialGradient>
+      <linearGradient id="beakGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#ffd54f" />
+        <stop offset="100%" stop-color="#f57f17" />
+      </linearGradient>
+    </defs>
+    <path d="M58 6 C41 6 35 20 35 37 C35 48 28 57 22 67 C13 80 12 96 22 106 C28 112 42 115 58 115 C74 115 88 112 94 106 C104 96 103 80 94 67 C88 57 81 48 81 37 C81 20 75 6 58 6 Z" fill="#111111" stroke="#2c2c2c" stroke-width="1.5" />
+    <path d="M35 45 C18 55 9 72 13 88 C16 96 23 96 27 86 C30 76 34 65 39 58" fill="#111111" stroke="#2c2c2c" stroke-width="1.5" stroke-linejoin="round" />
+    <path d="M81 45 C98 55 107 72 103 88 C100 96 93 96 89 86 C86 76 82 65 77 58" fill="#111111" stroke="#2c2c2c" stroke-width="1.5" stroke-linejoin="round" />
+    <path d="M58 46 C44 46 34 63 34 83 C34 99 44 109 58 109 C72 109 82 99 82 83 C82 63 72 46 58 46 Z" fill="url(#bellyGrad)" />
+    <ellipse cx="49" cy="24" rx="6.5" ry="8.5" fill="#ffffff" />
+    <ellipse cx="67" cy="24" rx="6.5" ry="8.5" fill="#ffffff" />
+    <circle cx="50.5" cy="25" r="3" fill="#000000" />
+    <circle cx="65.5" cy="25" r="3" fill="#000000" />
+    <circle cx="51.6" cy="23.5" r="1.1" fill="#ffffff" />
+    <circle cx="66.6" cy="23.5" r="1.1" fill="#ffffff" />
+    <path d="M44 35 C50 31 66 31 72 35 C74 39 68 45 58 45 C48 45 42 39 44 35 Z" fill="url(#beakGrad)" stroke="#e65100" stroke-width="1" />
+    <path d="M16 105 C14 114 28 121 45 118 C52 116 55 111 49 107 C40 103 25 101 16 105 Z" fill="url(#beakGrad)" stroke="#e65100" stroke-width="1" />
+    <path d="M100 105 C102 114 88 121 71 118 C64 116 61 111 67 107 C76 103 91 101 100 105 Z" fill="url(#beakGrad)" stroke="#e65100" stroke-width="1" />
+  </g>
 
   <text x="155" y="96" class="text"><tspan class="prompt-user">rainne</tspan>@<tspan class="prompt-path">asu</tspan></text>
   <text x="155" y="114" class="text muted">----------</text>
