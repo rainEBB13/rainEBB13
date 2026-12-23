@@ -73,11 +73,11 @@
     <tspan class="prompt-user">rainne@github</tspan>:<tspan class="prompt-path">~</tspan>$ <tspan class="cmd">./contact.sh</tspan>
   </text>
   <text x="24" y="444" class="text">
-    <tspan class="key">email:</tspan> <a href="mailto:YOUR_EMAIL" target="_blank"><tspan class="link">YOUR_EMAIL</tspan></a>
+    <tspan class="key">email:</tspan> <a href="mailto:rainneeliot13@gmail.com" target="_blank"><tspan class="link">rainneeliot13@gmail.com</tspan></a>
     <tspan class="muted">  |  </tspan>
-    <tspan class="key">linkedin:</tspan> <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank"><tspan class="link">/in/YOUR_LINKEDIN</tspan></a>
+    <tspan class="key">linkedin:</tspan> <a href="https://www.linkedin.com/in/rainnebusque/" target="_blank"><tspan class="link">/in/rainnebusque</tspan></a>
     <tspan class="muted">  |  </tspan>
-    <tspan class="key">codeforces:</tspan> <a href="https://codeforces.com/profile/YOUR_HANDLE" target="_blank"><tspan class="link">@YOUR_HANDLE</tspan></a>
+    <tspan class="key">github:</tspan> <a href="https://github.com/rainEBB13" target="_blank"><tspan class="link">@rainEBB13</tspan></a>
     <tspan class="cursor"> █</tspan>
   </text>
 </svg>
