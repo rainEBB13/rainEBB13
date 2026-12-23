@@ -16,6 +16,18 @@
     @keyframes blink { to { visibility: hidden; } }
   </style>
 
+  <defs>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    
+    <path id="lorenzPath" d="M 57 62 C 42 48, 18 32, 16 54 C 14 76, 40 84, 57 62 C 74 40, 100 32, 98 54 C 96 76, 72 84, 57 62 C 38 42, 12 24, 10 53 C 8 82, 38 92, 57 62 C 76 32, 106 24, 104 53 C 102 82, 74 92, 57 62 C 46 52, 26 40, 24 55 C 22 70, 44 76, 57 62 C 70 48, 92 40, 90 55 C 88 70, 68 76, 57 62 Z" />
+  </defs>
+
   <rect x="1" y="1" width="818" height="473" rx="12" class="bg" />
   <path d="M 1 13 Q 1 1 13 1 L 807 1 Q 819 1 819 13 L 819 36 L 1 36 Z" class="header" />
   <line x1="1" y1="36" x2="819" y2="36" stroke="#0f3d0f" stroke-width="1" />
@@ -30,8 +42,27 @@
   </text>
 
   
-  <g transform="translate(34, 84) scale(0.55)">
-    <path fill="#e6ece6" d="M135.4 89.2c-.2-22.2 18.1-32.9 18.9-33.4-10.3-15.1-26.4-17.1-32.1-17.4-13.5-1.4-26.6 8.1-33.5 8.1-6.9 0-17.5-7.9-28.9-7.7-14.8.2-28.5 8.7-36.1 21.9-15.5 26.8-4 66.4 11 88.1 7.4 10.6 16.1 22.5 27.6 22.1 11.1-.4 15.3-7.1 28.7-7.1 13.4 0 17.2 7.1 28.8 6.9 11.9-.2 19.4-10.7 26.7-21.4 8.5-12.3 12-24.3 12.2-24.9-.3-.1-23.1-8.9-23.3-35.4zM113.4 24.4c6.1-7.4 10.2-17.7 9.1-28-8.8.4-19.5 5.9-25.8 13.2-5.6 6.5-10.6 17-9.3 27 9.8.8 19.9-4.9 26-12.2z" />
+  <g transform="translate(24, 84)">
+    <rect x="0" y="0" width="114" height="114" rx="6" fill="#020502" stroke="#0f3d0f" stroke-width="1.5" />
+    
+    <line x1="57" y1="8" x2="57" y2="106" stroke="#0b290b" stroke-width="1" stroke-dasharray="2 3" />
+    <line x1="8" y1="57" x2="106" y2="57" stroke="#0b290b" stroke-width="1" stroke-dasharray="2 3" />
+    
+    <use href="#lorenzPath" fill="none" stroke="#0f3d0f" stroke-width="1.2" />
+    
+    <use href="#lorenzPath" fill="none" stroke="#00ff41" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="140 520" filter="url(#neonGlow)">
+      <animate attributeName="stroke-dashoffset" from="660" to="0" dur="5.5s" repeatCount="indefinite" />
+    </use>
+    
+    <circle r="2.8" fill="#e0ffe0" filter="url(#neonGlow)">
+      <animateMotion dur="5.5s" repeatCount="indefinite">
+        <mpath href="#lorenzPath" />
+      </animateMotion>
+    </circle>
+    
+    <circle cx="33" cy="56" r="1.8" fill="#39ff14" opacity="0.7" />
+    <circle cx="81" cy="56" r="1.8" fill="#39ff14" opacity="0.7" />
+    <text x="57" y="106" text-anchor="middle" class="text muted" font-size="9.5">dx/dt = Θ(x)Ξ</text>
   </g>
 
   <text x="155" y="96" class="text"><tspan class="prompt-user">rainne</tspan>@<tspan class="prompt-path">asu</tspan></text>
