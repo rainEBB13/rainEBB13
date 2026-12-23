@@ -1,0 +1,90 @@
+<svg width="820" height="475" viewBox="0 0 820 475" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #1e1e2e; stroke: #313244; stroke-width: 1.5; }
+    .header { fill: #181825; }
+    .text { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; fill: #cdd6f4; }
+    .prompt-user { fill: #a6e3a1; font-weight: 700; }
+    .prompt-path { fill: #89b4fa; font-weight: 700; }
+    .cmd { fill: #cdd6f4; }
+    .logo { fill: #cba6f7; font-weight: 700; }
+    .key { fill: #89dceb; font-weight: 700; }
+    .muted { fill: #6c7086; }
+    .dir { fill: #89b4fa; font-weight: 700; text-decoration: none; }
+    .dir:hover { text-decoration: underline; fill: #b4befe; }
+    .link { fill: #f5c2e7; text-decoration: none; }
+    .link:hover { text-decoration: underline; }
+    .cursor { fill: #f5e0dc; animation: blink 1.1s steps(2, start) infinite; }
+    @keyframes blink { to { visibility: hidden; } }
+  </style>
+
+  
+  <rect x="1" y="1" width="818" height="473" rx="12" class="bg" />
+  <path d="M 1 13 Q 1 1 13 1 L 807 1 Q 819 1 819 13 L 819 36 L 1 36 Z" class="header" />
+  <line x1="1" y1="36" x2="819" y2="36" stroke="#313244" stroke-width="1" />
+
+  
+  <circle cx="22" cy="18" r="6" fill="#f38ba8" />
+  <circle cx="42" cy="18" r="6" fill="#f9e2af" />
+  <circle cx="62" cy="18" r="6" fill="#a6e3a1" />
+  <text x="410" y="23" text-anchor="middle" class="text muted" font-size="12">rainne@asu: ~ (zsh)</text>
+
+  
+  <text x="24" y="66" class="text">
+    <tspan class="prompt-user">rainne@github</tspan>:<tspan class="prompt-path">~</tspan>$ <tspan class="cmd">neofetch</tspan>
+  </text>
+
+  
+  <text x="58" y="106" class="text logo" font-size="22">&gt;_</text>
+  
+  <text x="155" y="96" class="text"><tspan class="prompt-user">rainne</tspan>@<tspan class="prompt-path">asu</tspan></text>
+  <text x="155" y="114" class="text muted">----------</text>
+  <text x="155" y="134" class="text"><tspan class="key">Role:     </tspan>Data Science sophomore, Arizona State University</text>
+  <text x="155" y="154" class="text"><tspan class="key">Research: </tspan>sparse regression, symbolic regression, SINDy</text>
+  <text x="155" y="174" class="text"><tspan class="key">Stack:    </tspan>Python, SQL, scikit-learn, PyTorch, OpenCV</text>
+  <text x="155" y="194" class="text"><tspan class="key">Goal:     </tspan>ML/AI research</text>
+
+  
+  <text x="24" y="232" class="text">
+    <tspan class="prompt-user">rainne@github</tspan>:<tspan class="prompt-path">~</tspan>$ <tspan class="cmd">ls -l ~/projects</tspan>
+  </text>
+
+  <text x="24" y="256" class="text">
+    <tspan class="muted">drwxr-xr-x  </tspan>
+    <a href="https://github.com/YOUR_USERNAME/anime-recommendation-system" target="_blank"><tspan class="dir">anime-recommendation-system/</tspan></a>
+    <tspan class="muted">  # content-based recs: genre + TF-IDF</tspan>
+  </text>
+  <text x="24" y="278" class="text">
+    <tspan class="muted">drwxr-xr-x  </tspan>
+    <a href="https://github.com/YOUR_USERNAME/ph-housing-prices" target="_blank"><tspan class="dir">ph-housing-prices/</tspan></a>
+    <tspan class="muted">            # decision tree, scikit-learn</tspan>
+  </text>
+  <text x="24" y="300" class="text">
+    <tspan class="muted">drwxr-xr-x  </tspan>
+    <a href="https://github.com/YOUR_USERNAME/project-hail-rainne" target="_blank"><tspan class="dir">project-hail-rainne/</tspan></a>
+    <tspan class="muted">          # LLM fine-tuned on my own notes</tspan>
+  </text>
+  <text x="24" y="322" class="text">
+    <tspan class="muted">drwxr-xr-x  </tspan>
+    <a href="https://github.com/YOUR_USERNAME/nutriwell" target="_blank"><tspan class="dir">nutriwell/</tspan></a>
+    <tspan class="muted">                    # hackathon food donation app</tspan>
+  </text>
+
+  
+  <text x="24" y="360" class="text">
+    <tspan class="prompt-user">rainne@github</tspan>:<tspan class="prompt-path">~</tspan>$ <tspan class="cmd">cat now.txt</tspan>
+  </text>
+  <text x="24" y="382" class="text">Benchmarking late-fusion genre + TF-IDF synopsis similarity &amp; SINDy pipelines.</text>
+
+  
+  <text x="24" y="420" class="text">
+    <tspan class="prompt-user">rainne@github</tspan>:<tspan class="prompt-path">~</tspan>$ <tspan class="cmd">./contact.sh</tspan>
+  </text>
+  <text x="24" y="444" class="text">
+    <tspan class="key">email:</tspan> <a href="mailto:YOUR_EMAIL" target="_blank"><tspan class="link">YOUR_EMAIL</tspan></a>
+    <tspan class="muted">  |  </tspan>
+    <tspan class="key">linkedin:</tspan> <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank"><tspan class="link">/in/YOUR_LINKEDIN</tspan></a>
+    <tspan class="muted">  |  </tspan>
+    <tspan class="key">codeforces:</tspan> <a href="https://codeforces.com/profile/YOUR_HANDLE" target="_blank"><tspan class="link">@YOUR_HANDLE</tspan></a>
+    <tspan class="cursor"> █</tspan>
+  </text>
+</svg>
