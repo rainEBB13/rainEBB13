@@ -1,4 +1,4 @@
-<svg width="890" height="475" viewBox="0 0 890 475" xmlns="http://www.w3.org/2000/svg">
+<svg width="820" height="475" viewBox="0 0 820 475" xmlns="http://www.w3.org/2000/svg">
   <style>
     .bg { fill: #050a05; stroke: #0f3d0f; stroke-width: 1.5; }
     .header { fill: #020502; }
@@ -6,7 +6,6 @@
     .prompt-user { fill: #00ff41; font-weight: 700; }
     .prompt-path { fill: #39ff14; font-weight: 700; }
     .cmd { fill: #e0ffe0; }
-    .logo { fill: #00ff41; font-weight: 700; }
     .key { fill: #00e639; font-weight: 700; }
     .muted { fill: #2e6f32; }
     .dir { fill: #00ff41; font-weight: 700; text-decoration: none; }
@@ -17,20 +16,21 @@
     @keyframes blink { to { visibility: hidden; } }
   </style>
 
-  <rect x="1" y="1" width="888" height="473" rx="12" class="bg" />
-  <path d="M 1 13 Q 1 1 13 1 L 877 1 Q 889 1 889 13 L 889 36 L 1 36 Z" class="header" />
-  <line x1="1" y1="36" x2="889" y2="36" stroke="#0f3d0f" stroke-width="1" />
+  <rect x="1" y="1" width="818" height="473" rx="12" class="bg" />
+  <path d="M 1 13 Q 1 1 13 1 L 807 1 Q 819 1 819 13 L 819 36 L 1 36 Z" class="header" />
+  <line x1="1" y1="36" x2="819" y2="36" stroke="#0f3d0f" stroke-width="1" />
 
   <circle cx="22" cy="18" r="6" fill="#145214" />
   <circle cx="42" cy="18" r="6" fill="#1f7a1f" />
   <circle cx="62" cy="18" r="6" fill="#00ff41" />
-  <text x="445" y="23" text-anchor="middle" class="text muted" font-size="12">rainneb@Rainnes-MacBook-Air: ~ (zsh)</text>
+  <text x="410" y="23" text-anchor="middle" class="text muted" font-size="12">rainneb@Rainnes-MacBook-Air: ~ (zsh)</text>
 
   <text x="24" y="66" class="text">
     <tspan class="prompt-user">rainneb@Rainnes-MacBook-Air</tspan>:<tspan class="prompt-path">~</tspan>$ <tspan class="cmd">neofetch</tspan>
   </text>
 
-  <text x="58" y="106" class="text logo" font-size="22">&gt;_</text>
+  <rect x="24" y="84" width="114" height="114" rx="4" fill="#020502" stroke="#0f3d0f" stroke-width="1.5" />
+  
 
   <text x="155" y="96" class="text"><tspan class="prompt-user">rainne</tspan>@<tspan class="prompt-path">asu</tspan></text>
   <text x="155" y="114" class="text muted">----------</text>
@@ -74,9 +74,9 @@
   </text>
   <text x="24" y="444" class="text">
     <tspan class="key">email:</tspan> <a href="mailto:rainneeliot13@gmail.com" target="_blank"><tspan class="link">rainneeliot13@gmail.com</tspan></a>
-    <tspan class="muted"> | </tspan>
-    <tspan class="key">linkedin:</tspan> <a href="linkedin.com/in/rainnebusque/" target="_blank"><tspan class="link">https://www.linkedin.com/in/rainnebusque/</tspan></a>
-    <tspan class="muted"> | </tspan>
+    <tspan class="muted">  |  </tspan>
+    <tspan class="key">linkedin:</tspan> <a href="https://www.linkedin.com/in/rainnebusque/" target="_blank"><tspan class="link">linkedin.com/in/rainnebusque</tspan></a>
+    <tspan class="muted">  |  </tspan>
     <tspan class="key">github:</tspan> <a href="https://github.com/rainEBB13" target="_blank"><tspan class="link">@rainEBB13</tspan></a>
     <tspan class="cursor"> █</tspan>
   </text>
